@@ -2,13 +2,13 @@
  - High Performance
  - High Concurrency
  - Low Resource Usage
-# Installation guide of Nginx in ubuntu and centos distro systems
-## Installation from ubuntu package manager
+# Installation guide of Nginx in Ubuntu and CentOS distro systems
+## Installation from Ubuntu package manager
 ```
 $ apt-get update
 $ apt-get install nginx -y
 ```
-- If it's not available in ubuntu package list then visit official site of [Nginx](#http://nginx.org/).
+- If it's not available in Ubuntu package list then visit official site of [Nginx](#http://nginx.org/).
 - You can download nginx source code from right side of download section.
 - Basically there is a multiple options to download different source code.
   * Mainline Version
@@ -49,7 +49,7 @@ checking for OS
 ```
 $ apt-get install build-essential
            or
-- For centos distro
+- For CentOS distro
 $ yum groupinstall "Development Tools"
 ```
 -
@@ -66,7 +66,7 @@ statically from the source with nginx by using --with-pcre=<path> option.
 ```
 $ apt-get install libpcre3 libpcre3-dev zlib1g zlib1g-dev libssl-dev
                        or
-- For centos distro
+- For CentOS distro
 $ yum install pcre pcre-devel zlib zlib-devel openssl openssl-devel
 ```
 - Before compile the source code, we have to added some custom configuration flags. To check that flags 
@@ -122,7 +122,3 @@ $ nginx
 $ ps -aux | grep nginx
 ```
 - You can check into the default browser as well.
-
-
-
-
