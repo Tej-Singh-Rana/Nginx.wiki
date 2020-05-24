@@ -38,8 +38,8 @@ $ nginx -s start
 $ ps -aux | grep nginx
 ```
 - Adding systemd service, so we are going to add shell scripts.
-- It's available in official site of nginx [www.nginx.com](#https://www.nginx.com/resources/wiki/start/topics/examples/initscripts/).
-- We have to click on Systemd > [NGINX systemd service file](#https://www.nginx.com/resources/wiki/start/topics/examples/systemd/).
+- It's available in official site of nginx [www.nginx.com](https://www.nginx.com/resources/wiki/start/topics/examples/initscripts/).
+- We have to click on Systemd > [NGINX systemd service file](https://www.nginx.com/resources/wiki/start/topics/examples/systemd/).
 - Standard location of service file in the system is /lib/systemd/system.
 - Save this file as /lib/systemd/system/nginx.service.
 - Creating a file of nginx.service into the given location.
