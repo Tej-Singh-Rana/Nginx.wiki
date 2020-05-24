@@ -97,7 +97,7 @@ nginx path prefix: "/usr/local/nginx"
 - We are customizing nginx installation, actual benefits to build nginx from source code is that increasing page speed, ssl, extending nginx functionality and can add custom modules. So that one is not possible from package manager. 
 - It will take time to validate and configure.
 - Nginx modules exists in two forms : 1. Bundle Modules(GZIP, SPDY, SSL, GEOIP) 2. 3rd Party Modules
-- [Nginx docs](#http://nginx.org/en/docs/).
+- [Nginx docs](http://nginx.org/en/docs/).
 - After successfully complete custom configuration, we can compile this configuration source code by running `make` command.
 ``` 
 $ make
