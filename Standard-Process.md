@@ -72,7 +72,16 @@ WantedBy=multi-user.target
 ```
 $ systemctl start nginx
 ```
-- You can nginx service is on.
+- You have to reload the daemon as well to make it enable in the system process.
+```
+$ systemctl daemon-reload
+``` 
+- If you see an error, then kill that pre-generated PID by `kill` command.
+- It will kill that process within seconds.
+```
+$ kill -9 <PID-number>
+```
+- You can see that nginx service is on.
 ```
 $ ps -aux | grep nginx
 ```
