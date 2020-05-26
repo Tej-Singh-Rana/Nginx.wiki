@@ -78,7 +78,7 @@ $ ./configure --help
 - In the nginx documentation page, you will see [Building nginx from Sources](http://nginx.org/en/docs/configure.html).
 - There is detail explained about each flags what is the workflow of that options. We are going to add some flags.
 ```
-$ ./configure --conf-path=/etc/nginx/nginx.conf --sbin-path=/usr/bin/nginx --error-log-path=/var/log/nginx/error.log --http-log-path=/var/log/nginx/access.log --with-pcre --pid-path=/var/run/nginx.pid--with-http_ssl_module
+$ ./configure --conf-path=/etc/nginx/nginx.conf --sbin-path=/usr/bin/nginx --error-log-path=/var/log/nginx/error.log --http-log-path=/var/log/nginx/access.log --with-pcre --pid-path=/var/run/nginx.pid --with-http_ssl_module
 
 nginx path prefix: "/usr/local/nginx"
   nginx binary file: "/usr/bin/nginx"
